@@ -30,6 +30,11 @@ wheels/
 *.manifest
 *.spec
 
+# Archivos del instalador y ejecutables (demasiado grandes para GitHub)
+instalador/
+dist/
+*.exe
+
 # Installer logs
 pip-log.txt
 pip-delete-this-directory.txt
